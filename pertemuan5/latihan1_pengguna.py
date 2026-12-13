@@ -66,6 +66,7 @@ if __name__ == "__main__":
     SANDI_A = "a" * 10
     SANDI_B = "b" * 10
     SANDI_BARU = "c" * 10
+    SANDI_SALAH = "z" * 10
     admin = Admin("rina", SANDI_A, ["baca", "tulis", "hapus"])
     member = Member("budi", SANDI_B)
     member.tambah_poin(50)
@@ -75,7 +76,7 @@ if __name__ == "__main__":
 
     print("\n--- Uji kasus yang ditolak ---")
     kasus = [
-        ("Password lama salah", lambda: admin.ganti_password("salah", SANDI_BARU)),
+        ("Password lama salah", lambda: admin.ganti_password(SANDI_SALAH, SANDI_BARU)),
         ("Password baru terlalu pendek", lambda: member.ganti_password(SANDI_B, "pendek")),
         ("Poin nol", lambda: member.tambah_poin(0)),
         ("Poin negatif", lambda: member.tambah_poin(-5)),
