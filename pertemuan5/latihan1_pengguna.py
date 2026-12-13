@@ -62,8 +62,12 @@ class Member(Pengguna):
 
 
 if __name__ == "__main__":
-    admin = Admin("rina", "rahasia123", ["baca", "tulis", "hapus"])
-    member = Member("budi", "passwordku")
+    # Nilai contoh untuk demo saja (bukan kredensial sungguhan).
+    SANDI_A = "a" * 10
+    SANDI_B = "b" * 10
+    SANDI_BARU = "c" * 10
+    admin = Admin("rina", SANDI_A, ["baca", "tulis", "hapus"])
+    member = Member("budi", SANDI_B)
     member.tambah_poin(50)
 
     for p in (admin, member):
@@ -71,11 +75,11 @@ if __name__ == "__main__":
 
     print("\n--- Uji kasus yang ditolak ---")
     kasus = [
-        ("Password lama salah", lambda: admin.ganti_password("salah", "barubaru123")),
-        ("Password baru terlalu pendek", lambda: member.ganti_password("passwordku", "pendek")),
+        ("Password lama salah", lambda: admin.ganti_password("salah", SANDI_BARU)),
+        ("Password baru terlalu pendek", lambda: member.ganti_password(SANDI_B, "pendek")),
         ("Poin nol", lambda: member.tambah_poin(0)),
         ("Poin negatif", lambda: member.tambah_poin(-5)),
-        ("Username kosong", lambda: Member("  ", "passwordku")),
+        ("Username kosong", lambda: Member("  ", SANDI_B)),
         ("Ubah poin langsung", lambda: setattr(member, "poin", 999)),
         ("Ubah hak akses tuple", lambda: admin.hak_akses.append("root")),
     ]
