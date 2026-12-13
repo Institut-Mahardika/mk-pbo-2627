@@ -1,0 +1,141 @@
+
+=== Laundry Mahasiswa ===
+1. Lihat layanan
+2. Simulasi biaya
+3. Terima cucian
+4. Riwayat dan pendapatan
+5. Cari nota
+0. Keluar
+Pilih menu: Nama pelanggan: Berat (kg)    : Gagal: Masukkan angka, misalnya 3 atau 2.5.
+
+=== Laundry Mahasiswa ===
+1. Lihat layanan
+2. Simulasi biaya
+3. Terima cucian
+4. Riwayat dan pendapatan
+5. Cari nota
+0. Keluar
+Pilih menu: Nama pelanggan: Berat (kg)    : Gagal: Masukkan angka, misalnya 3 atau 2.5.
+
+=== Laundry Mahasiswa ===
+1. Lihat layanan
+2. Simulasi biaya
+3. Terima cucian
+4. Riwayat dan pendapatan
+5. Cari nota
+0. Keluar
+Pilih menu: Menu tidak tersedia.
+
+=== Laundry Mahasiswa ===
+1. Lihat layanan
+2. Simulasi biaya
+3. Terima cucian
+4. Riwayat dan pendapatan
+5. Cari nota
+0. Keluar
+Pilih menu: Nama pelanggan: Berat (kg)    : Kode  Layanan       Estimasi  Keterangan
+L01   Cuci Kering   2 hari    Tarif per kg.
+L02   Cuci Setrika  3 hari    Tarif per kg, sudah termasuk setrika dan lipat.
+L03   Cuci Kilat    1 hari    Tarif per kg, minimal 2 kg.
+L04   Cuci Selimut  2 hari    Tarif per selimut: Rp30.000 (sampai 3 kg), Rp45.000.
+Kode layanan  : Gagal: Kode layanan L09 tidak ditemukan.
+
+=== Laundry Mahasiswa ===
+1. Lihat layanan
+2. Simulasi biaya
+3. Terima cucian
+4. Riwayat dan pendapatan
+5. Cari nota
+0. Keluar
+Pilih menu: Nama pelanggan: Berat (kg)    : Kode  Layanan       Estimasi  Keterangan
+L01   Cuci Kering   2 hari    Tarif per kg.
+L02   Cuci Setrika  3 hari    Tarif per kg, sudah termasuk setrika dan lipat.
+L03   Cuci Kilat    1 hari    Tarif per kg, minimal 2 kg.
+L04   Cuci Selimut  2 hari    Tarif per selimut: Rp30.000 (sampai 3 kg), Rp45.000.
+Kode layanan  :         LAUNDRY MAHASISWA         
+Nota   : LDR-001
+Nama   : Siti
+----------------------------------
+Cuci Selimut 3 kg
+Estimasi selesai: 2 hari
+----------------------------------
+TOTAL                     Rp30.000
+
+=== Laundry Mahasiswa ===
+1. Lihat layanan
+2. Simulasi biaya
+3. Terima cucian
+4. Riwayat dan pendapatan
+5. Cari nota
+0. Keluar
+Pilih menu: Menu tidak tersedia.
+
+=== Laundry Mahasiswa ===
+1. Lihat layanan
+2. Simulasi biaya
+3. Terima cucian
+4. Riwayat dan pendapatan
+5. Cari nota
+0. Keluar
+Pilih menu: Kode  Layanan       Estimasi  Keterangan
+L01   Cuci Kering   2 hari    Tarif per kg.
+L02   Cuci Setrika  3 hari    Tarif per kg, sudah termasuk setrika dan lipat.
+L03   Cuci Kilat    1 hari    Tarif per kg, minimal 2 kg.
+L04   Cuci Selimut  2 hari    Tarif per selimut: Rp30.000 (sampai 3 kg), Rp45.000.
+
+=== Laundry Mahasiswa ===
+1. Lihat layanan
+2. Simulasi biaya
+3. Terima cucian
+4. Riwayat dan pendapatan
+5. Cari nota
+0. Keluar
+Pilih menu: Berat (kg): Simulasi biaya untuk 4 kg:
+  Cuci Kering   Rp24.000
+  Cuci Setrika  Rp32.000
+  Cuci Kilat    Rp48.000
+  Cuci Selimut  Rp45.000
+
+=== Laundry Mahasiswa ===
+1. Lihat layanan
+2. Simulasi biaya
+3. Terima cucian
+4. Riwayat dan pendapatan
+5. Cari nota
+0. Keluar
+Pilih menu: LDR-001  Siti      Cuci Selimut    Rp30.000
+Pendapatan: Rp30.000
+
+=== Laundry Mahasiswa ===
+1. Lihat layanan
+2. Simulasi biaya
+3. Terima cucian
+4. Riwayat dan pendapatan
+5. Cari nota
+0. Keluar
+Pilih menu: Nomor nota:         LAUNDRY MAHASISWA         
+Nota   : LDR-001
+Nama   : Siti
+----------------------------------
+Cuci Selimut 3 kg
+Estimasi selesai: 2 hari
+----------------------------------
+TOTAL                     Rp30.000
+
+=== Laundry Mahasiswa ===
+1. Lihat layanan
+2. Simulasi biaya
+3. Terima cucian
+4. Riwayat dan pendapatan
+5. Cari nota
+0. Keluar
+Pilih menu: Nomor nota: Gagal: Nota XX tidak ditemukan.
+
+=== Laundry Mahasiswa ===
+1. Lihat layanan
+2. Simulasi biaya
+3. Terima cucian
+4. Riwayat dan pendapatan
+5. Cari nota
+0. Keluar
+Pilih menu: Terima kasih.
