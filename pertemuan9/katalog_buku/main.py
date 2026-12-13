@@ -1,0 +1,89 @@
+# katalog_buku/main.py
+# Aplikasi CLI Katalog Buku yang datanya tidak hilang saat ditutup.
+
+from laporan import ekspor_laporan
+from models import Buku
+from penyimpanan import PenyimpananJSON
+
+FILE_DATA = "data/katalog.json"
+FILE_LAPORAN = "laporan/laporan_katalog.txt"
+
+
+def input_angka(pesan):
+    while True:
+        try:
+            return int(input(pesan))
+        except ValueError:
+            print("  Harus berupa angka bulat, coba lagi.")
+
+
+def tampilkan(daftar):
+    if not daftar:
+        print("  (tidak ada data)")
+        return
+    print(f"  {'Kode':<6} {'Judul':<26} {'Penulis':<20} Tahun  Stok")
+    for buku in daftar:
+        print(" ", buku)
+
+
+def menu_lihat(katalog, gudang):
+    tampilkan(katalog)
+
+
+def menu_tambah(katalog, gudang):
+    kode = input("  Kode buku   : ").strip().upper()
+    if any(b.kode == kode for b in katalog):
+        print(f"  Kode {kode} sudah dipakai.")
+        return
+    try:
+        buku = Buku(kode, input("  Judul       : "),
+                    input("  Penulis     : "),
+                    input_angka("  Tahun terbit: "),
+                    input_angka("  Stok        : "))
+    except ValueError as e:
+        print("  Gagal menambah:", e)
+        return
+    katalog.append(buku)
+    gudang.simpan(katalog)             # simpan langsung setiap berubah
+    print(f"  Buku {buku.kode} ditambahkan dan tersimpan.")
+
+
+def menu_cari(katalog, gudang):
+    kata = input("  Kata kunci judul/penulis: ")
+    tampilkan([b for b in katalog if b.cocok(kata)])
+
+
+def menu_ekspor(katalog, gudang):
+    lokasi = ekspor_laporan(katalog, FILE_LAPORAN)
+    print(f"  Laporan ditulis ke {lokasi.as_posix()}")
+
+
+MENU = {
+    "1": ("Lihat katalog", menu_lihat),
+    "2": ("Tambah buku", menu_tambah),
+    "3": ("Cari buku", menu_cari),
+    "4": ("Ekspor laporan (.txt)", menu_ekspor),
+}
+
+
+def main():
+    gudang = PenyimpananJSON(FILE_DATA)
+    katalog = gudang.muat()
+    print(f"{len(katalog)} buku dimuat dari {FILE_DATA}")
+    while True:
+        print("\n=== KATALOG BUKU ===")
+        for kunci, (judul, _) in MENU.items():
+            print(f"{kunci}. {judul}")
+        print("0. Keluar")
+        pilihan = input("Pilih menu: ").strip()
+        if pilihan == "0":
+            print("Data sudah tersimpan. Sampai jumpa!")
+            break
+        if pilihan in MENU:
+            MENU[pilihan][1](katalog, gudang)
+        else:
+            print("  Menu tidak dikenal.")
+
+
+if __name__ == "__main__":
+    main()

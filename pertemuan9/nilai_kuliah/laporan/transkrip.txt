@@ -1,0 +1,13 @@
+TRANSKRIP NILAI SEMENTARA
+Nama: Contoh Mahasiswa
+NIM: 2301010001
+
+IF14     Pemrograman Berorientasi Obj   3     A   12.0
+IF13     Jaringan Komputer              3     B    9.0
+UM01     Pancasila                      2    AB    7.0
+IF11     Struktur Data                  3    BC    7.5
+IF12     Basis Data                     3     A   12.0
+IF16     Matematika Diskrit             4     C    8.0
+
+Total SKS: 18
+IPK: 3.08

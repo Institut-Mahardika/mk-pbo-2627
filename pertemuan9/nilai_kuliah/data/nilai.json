@@ -1,0 +1,38 @@
+[
+  {
+    "kode": "IF14",
+    "nama": "Pemrograman Berorientasi Objek",
+    "sks": 3,
+    "nilai_huruf": "A"
+  },
+  {
+    "kode": "IF13",
+    "nama": "Jaringan Komputer",
+    "sks": 3,
+    "nilai_huruf": "B"
+  },
+  {
+    "kode": "UM01",
+    "nama": "Pancasila",
+    "sks": 2,
+    "nilai_huruf": "AB"
+  },
+  {
+    "kode": "IF11",
+    "nama": "Struktur Data",
+    "sks": 3,
+    "nilai_huruf": "BC"
+  },
+  {
+    "kode": "IF12",
+    "nama": "Basis Data",
+    "sks": 3,
+    "nilai_huruf": "A"
+  },
+  {
+    "kode": "IF16",
+    "nama": "Matematika Diskrit",
+    "sks": 4,
+    "nilai_huruf": "C"
+  }
+]
