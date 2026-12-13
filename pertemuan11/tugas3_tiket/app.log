@@ -1,0 +1,29 @@
+2026-12-13 16:15:36,042 | INFO     | repository.tiket_repository | data.json belum ada, mulai dari data kosong
+2026-12-13 16:15:36,042 | INFO     | __main__ | Aplikasi dimulai, petugas Dewi
+2026-12-13 16:15:36,042 | DEBUG    | __main__ | Menu 1 dipilih
+2026-12-13 16:15:36,046 | INFO     | repository.tiket_repository | Tiket TK-0001 dipesan, kelas Eksekutif
+2026-12-13 16:15:36,046 | DEBUG    | __main__ | Menu 1 dipilih
+2026-12-13 16:15:36,046 | INFO     | repository.tiket_repository | Tiket TK-0002 dipesan, kelas Ekonomi
+2026-12-13 16:15:36,046 | DEBUG    | __main__ | Menu 1 dipilih
+2026-12-13 16:15:36,047 | INFO     | repository.tiket_repository | Tiket TK-0003 dipesan, kelas Bisnis
+2026-12-13 16:15:36,047 | DEBUG    | __main__ | Menu 1 dipilih
+2026-12-13 16:15:36,048 | INFO     | repository.tiket_repository | Tiket TK-0004 dipesan, kelas Ekonomi
+2026-12-13 16:15:36,049 | DEBUG    | __main__ | Menu 1 dipilih
+2026-12-13 16:15:36,049 | INFO     | repository.tiket_repository | Tiket TK-0005 dipesan, kelas Eksekutif
+2026-12-13 16:15:36,049 | DEBUG    | __main__ | Menu 4 dipilih
+2026-12-13 16:15:36,049 | INFO     | repository.tiket_repository | Tiket TK-0002 diubah
+2026-12-13 16:15:36,050 | DEBUG    | __main__ | Menu 4 dipilih
+2026-12-13 16:15:36,050 | WARNING  | repository.tiket_repository | UBAH 'TK-9999' gagal: TiketTidakDitemukanError('TK-9999')
+2026-12-13 16:15:36,050 | DEBUG    | __main__ | Menu 4 dipilih
+2026-12-13 16:15:36,050 | WARNING  | repository.tiket_repository | UBAH 'TK-0003' gagal: ValueError('Tanggal harus berformat YYYY-MM-DD')
+2026-12-13 16:15:36,050 | DEBUG    | __main__ | Menu 1 dipilih
+2026-12-13 16:15:36,050 | DEBUG    | __main__ | Menu 5 dipilih
+2026-12-13 16:15:36,050 | INFO     | repository.tiket_repository | Tiket TK-0001 dibatalkan
+2026-12-13 16:15:36,050 | DEBUG    | __main__ | Menu 2 dipilih
+2026-12-13 16:15:36,050 | INFO     | __main__ | Aplikasi ditutup
+2026-12-13 16:15:36,105 | INFO     | repository.tiket_repository | 4 tiket dimuat dari data.json
+2026-12-13 16:15:36,105 | INFO     | __main__ | Aplikasi dimulai, petugas Rina
+2026-12-13 16:15:36,106 | DEBUG    | __main__ | Menu 6 dipilih
+2026-12-13 16:15:36,106 | DEBUG    | __main__ | Menu 6 dipilih
+2026-12-13 16:15:36,106 | DEBUG    | __main__ | Menu 7 dipilih
+2026-12-13 16:15:36,106 | INFO     | __main__ | Aplikasi ditutup

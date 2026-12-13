@@ -1,0 +1,47 @@
+Nama petugas: 4 tiket dimuat dari data.json
+
+=== SISTEM TIKET KERETA API ===
+1. Pesan tiket
+2. Lihat semua tiket
+3. Cari tiket
+4. Ubah tiket
+5. Batalkan tiket
+6. Riwayat satu tiket (audit)
+7. Periksa keutuhan audit
+0. Keluar
+Pilih menu:   ID tiket:   #2 2026-12-13T16:15:36+00:00 Dewi TAMBAH BERHASIL
+  #6 2026-12-13T16:15:36+00:00 Dewi UBAH BERHASIL
+
+=== SISTEM TIKET KERETA API ===
+1. Pesan tiket
+2. Lihat semua tiket
+3. Cari tiket
+4. Ubah tiket
+5. Batalkan tiket
+6. Riwayat satu tiket (audit)
+7. Periksa keutuhan audit
+0. Keluar
+Pilih menu:   ID tiket:   #1 2026-12-13T16:15:36+00:00 Dewi TAMBAH BERHASIL
+  #9 2026-12-13T16:15:36+00:00 Dewi HAPUS BERHASIL
+
+=== SISTEM TIKET KERETA API ===
+1. Pesan tiket
+2. Lihat semua tiket
+3. Cari tiket
+4. Ubah tiket
+5. Batalkan tiket
+6. Riwayat satu tiket (audit)
+7. Periksa keutuhan audit
+0. Keluar
+Pilih menu:   Jejak audit utuh.
+
+=== SISTEM TIKET KERETA API ===
+1. Pesan tiket
+2. Lihat semua tiket
+3. Cari tiket
+4. Ubah tiket
+5. Batalkan tiket
+6. Riwayat satu tiket (audit)
+7. Periksa keutuhan audit
+0. Keluar
+Pilih menu: Data tersimpan. Sampai jumpa!

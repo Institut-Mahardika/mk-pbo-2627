@@ -8,6 +8,7 @@ import builtins
 import contextlib
 import io
 import json
+import logging
 import re
 import tempfile
 import traceback
@@ -17,6 +18,8 @@ import main
 from models import RUTE, Tiket
 from repository.tiket_repository import (TiketRepository,
                                          TiketTidakDitemukanError)
+
+logging.getLogger().addHandler(logging.NullHandler())  # layar bersih
 
 AKAR = Path(__file__).parent
 RUTE_JKT = RUTE["R1"]

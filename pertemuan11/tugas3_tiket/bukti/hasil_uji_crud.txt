@@ -1,0 +1,5 @@
+LULUS  uji_create
+LULUS  uji_delete
+LULUS  uji_read
+LULUS  uji_update
+Hasil uji_crud: 4/4 lulus

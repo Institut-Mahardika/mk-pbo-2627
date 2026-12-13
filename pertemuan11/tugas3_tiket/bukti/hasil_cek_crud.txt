@@ -1,0 +1,15 @@
+LULUS  uji_1_file_belum_ada
+LULUS  uji_2_tambah_tersimpan
+LULUS  uji_3_muat_ulang
+LULUS  uji_4_id_tidak_dipakai_ulang
+LULUS  uji_5_id_ganda
+LULUS  uji_6_cari_id
+LULUS  uji_7_cari_nama
+LULUS  uji_8_ubah
+LULUS  uji_9_ubah_tidak_sah
+LULUS  uji_10_hapus
+LULUS  uji_11_total_pendapatan
+LULUS  uji_12_file_rusak_dan_data_tidak_sah
+LULUS  uji_13_pola_repository
+LULUS  uji_14_alur_menu
+Skor pemeriksa: 14/14

@@ -1,0 +1,22 @@
+LULUS  uji_01_siapkan_logging
+LULUS  uji_02_siapkan_logging_berulang
+LULUS  uji_03_audit_catat
+LULUS  uji_04_audit_berantai_dan_baca
+LULUS  uji_05_verifikasi_utuh
+LULUS  uji_06_verifikasi_isi_diubah
+LULUS  uji_07_verifikasi_hapus_dan_rusak
+LULUS  uji_08_log_saat_memuat
+LULUS  uji_09_tambah_tercatat
+LULUS  uji_10_ubah_hapus_tercatat
+LULUS  uji_11_kegagalan_tercatat
+LULUS  uji_12_exception_tetap_dilempar
+LULUS  uji_13_log_tanpa_nama_penumpang
+LULUS  uji_14_baris_baru_tidak_lolos
+LULUS  uji_15_tanpa_print_dan_input
+LULUS  uji_16_main_bootstrap
+LULUS  uji_17_menu_riwayat
+LULUS  uji_18_menu_periksa_audit
+LULUS  uji_19_galat_tak_terduga
+LULUS  uji_20_menu_tanpa_audit
+LULUS  uji_21_uji_crud_buatan_sendiri
+Skor pemeriksa: 21/21
