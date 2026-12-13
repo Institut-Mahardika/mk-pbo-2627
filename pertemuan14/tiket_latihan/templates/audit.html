@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block judul %}Audit{% endblock %}
+{% block isi %}
+<h1>Jejak Audit</h1>
+{% if utuh %}
+<p class="ok">Jejak audit utuh.</p>
+{% else %}
+<p class="bahaya-teks">PERINGATAN: jejak audit bermasalah di baris {{ baris }}.</p>
+{% endif %}
+{% if catatan %}
+<table>
+  <thead>
+    <tr><th>No</th><th>Waktu</th><th>Aktor</th><th>Aksi</th><th>ID</th><th>Status</th></tr>
+  </thead>
+  <tbody>
+  {% for c in catatan %}
+    <tr>
+      <td>{{ c.no }}</td><td>{{ c.waktu }}</td><td>{{ c.aktor }}</td>
+      <td>{{ c.aksi }}</td><td>{{ c.id }}</td><td>{{ c.status }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<p>Belum ada catatan audit.</p>
+{% endif %}
+{% endblock %}

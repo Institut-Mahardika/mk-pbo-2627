@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block judul %}Daftar Tiket{% endblock %}
+{% block isi %}
+<h1>Daftar Tiket</h1>
+<form method="get" action="{{ url_for('tiket.daftar') }}">
+  <input type="search" name="q" value="{{ q }}"
+         placeholder="Nama penumpang">
+  <button type="submit">Cari</button>
+</form>
+{% if daftar %}
+<table>
+  <thead>
+    <tr><th>ID</th><th>Penumpang</th><th>Rute</th><th>Tanggal</th>
+        <th>Kelas</th><th>Harga</th></tr>
+  </thead>
+  <tbody>
+  {% for t in daftar %}
+    <tr>
+      <td><a href="{{ url_for('tiket.detail', id_tiket=t.id_tiket) }}">{{ t.id_tiket }}</a></td>
+      <td>{{ t.nama_penumpang }}</td>
+      <td>{{ t.rute }}</td>
+      <td>{{ t.tanggal }}</td>
+      <td>{{ t.kelas }}</td>
+      <td>{{ t.harga|rupiah }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<p>Belum ada tiket.</p>
+{% endif %}
+<p>{{ judul_total }}: {{ total|rupiah }}</p>
+{% endblock %}

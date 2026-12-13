@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block judul %}Kesalahan server{% endblock %}
+{% block isi %}
+<h1>Terjadi kesalahan pada server</h1>
+<p>Kesalahan sudah dicatat. Silakan coba lagi nanti.</p>
+<p><a href="{{ url_for('tiket.daftar') }}">Kembali ke daftar tiket</a></p>
+{% endblock %}

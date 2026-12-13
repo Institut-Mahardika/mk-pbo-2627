@@ -1,0 +1,21 @@
+# /etc/systemd/system/tiket.service
+# Menjalankan aplikasi sebagai layanan: otomatis hidup saat boot dan
+# dihidupkan ulang bila mati. Ganti jalur dan nama pengguna sesuai VPS.
+[Unit]
+Description=Sistem Tiket Kereta Api (Flask, Gunicorn)
+After=network.target
+
+[Service]
+User=tiket
+Group=tiket
+WorkingDirectory=/srv/tiket
+EnvironmentFile=/etc/tiket.env
+ExecStart=/srv/tiket/venv/bin/gunicorn --bind 127.0.0.1:8000 \
+    --workers 1 --threads 4 wsgi:app
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

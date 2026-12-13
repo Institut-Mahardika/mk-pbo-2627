@@ -1,0 +1,5 @@
+LULUS  uji_01_tamu_dialihkan_ke_masuk
+LULUS  uji_02_sandi_salah_ditolak
+LULUS  uji_03_admin_masuk_lalu_buka_audit
+LULUS  uji_04_pelanggan_dibatasi
+Hasil uji_auth: 4/4 lulus

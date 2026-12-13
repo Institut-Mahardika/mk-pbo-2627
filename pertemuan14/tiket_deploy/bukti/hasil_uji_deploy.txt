@@ -1,0 +1,5 @@
+LULUS  uji_01_development_bawaan
+LULUS  uji_02_produksi_tanpa_secret_ditolak
+LULUS  uji_03_healthz_ok
+LULUS  uji_04_header_keamanan
+Hasil uji_deploy: 4/4 lulus

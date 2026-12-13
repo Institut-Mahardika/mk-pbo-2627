@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block judul %}Akses ditolak{% endblock %}
+{% block isi %}
+<h1>Akses ditolak</h1>
+<p>Anda tidak memiliki izin untuk membuka halaman atau melakukan aksi
+  ini.</p>
+<p><a href="{{ url_for('buku.daftar') }}">Kembali ke katalog</a></p>
+{% endblock %}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block judul %}Katalog{% endblock %} - Katalog Buku</title>
+  <link rel="stylesheet"
+        href="{{ url_for('static', filename='gaya.css') }}">
+</head>
+<body>
+<nav>
+  {% if g.pengguna %}
+  <a href="{{ url_for('buku.daftar') }}">Katalog</a>
+  {% if g.pengguna.boleh("buku.kelola") %}
+  <a href="{{ url_for('buku.tambah') }}">Tambah Buku</a>
+  {% endif %}
+  <span class="pengguna">{{ g.pengguna.nama }}
+    ({{ g.pengguna.peran.nama }})</span>
+  <form method="post" action="{{ url_for('auth.keluar') }}"
+        class="inline">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <button type="submit">Keluar</button>
+  </form>
+  {% else %}
+  <a href="{{ url_for('auth.masuk') }}">Masuk</a>
+  <a href="{{ url_for('auth.daftar') }}">Daftar Akun</a>
+  {% endif %}
+</nav>
+{% for kategori, isi in get_flashed_messages(with_categories=true) %}
+<div class="notif {{ kategori }}" role="alert">{{ isi }}</div>
+{% endfor %}
+<main>
+{% block isi %}{% endblock %}
+</main>
+<footer>Katalog Buku v5 | Pemrograman Berorientasi Objek</footer>
+</body>
+</html>
