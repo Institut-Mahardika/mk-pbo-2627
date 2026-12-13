@@ -1,0 +1,130 @@
+0 tiket dimuat dari data.json
+
+=== SISTEM TIKET KERETA API ===
+1. Pesan tiket
+2. Lihat semua tiket
+3. Cari tiket
+4. Ubah tiket
+5. Batalkan tiket
+0. Keluar
+Pilih menu:   Nama penumpang       :   Rute tersedia:
+    R1. Cirebon - Jakarta Gambir (220 km)
+    R2. Cirebon - Semarang Tawang (235 km)
+    R3. Cirebon - Purwokerto (135 km)
+    R4. Cirebon - Yogyakarta (330 km)
+    R5. Cirebon - Surabaya Pasarturi (510 km)
+  Pilih kode rute      :   Tanggal (YYYY-MM-DD) :   Kelas (Ekonomi/Bisnis/Eksekutif):   Tiket TK-0001 dipesan, harga Rp162.000.
+
+=== SISTEM TIKET KERETA API ===
+1. Pesan tiket
+2. Lihat semua tiket
+3. Cari tiket
+4. Ubah tiket
+5. Batalkan tiket
+0. Keluar
+Pilih menu:   Nama penumpang       :   Rute tersedia:
+    R1. Cirebon - Jakarta Gambir (220 km)
+    R2. Cirebon - Semarang Tawang (235 km)
+    R3. Cirebon - Purwokerto (135 km)
+    R4. Cirebon - Yogyakarta (330 km)
+    R5. Cirebon - Surabaya Pasarturi (510 km)
+  Pilih kode rute      :   Tanggal (YYYY-MM-DD) :   Kelas (Ekonomi/Bisnis/Eksekutif):   Tiket TK-0002 dipesan, harga Rp35.000.
+
+=== SISTEM TIKET KERETA API ===
+1. Pesan tiket
+2. Lihat semua tiket
+3. Cari tiket
+4. Ubah tiket
+5. Batalkan tiket
+0. Keluar
+Pilih menu:   Nama penumpang       :   Rute tersedia:
+    R1. Cirebon - Jakarta Gambir (220 km)
+    R2. Cirebon - Semarang Tawang (235 km)
+    R3. Cirebon - Purwokerto (135 km)
+    R4. Cirebon - Yogyakarta (330 km)
+    R5. Cirebon - Surabaya Pasarturi (510 km)
+  Pilih kode rute      :   Tanggal (YYYY-MM-DD) :   Kelas (Ekonomi/Bisnis/Eksekutif):   Tiket TK-0003 dipesan, harga Rp147.000.
+
+=== SISTEM TIKET KERETA API ===
+1. Pesan tiket
+2. Lihat semua tiket
+3. Cari tiket
+4. Ubah tiket
+5. Batalkan tiket
+0. Keluar
+Pilih menu:   Nama penumpang       :   Rute tersedia:
+    R1. Cirebon - Jakarta Gambir (220 km)
+    R2. Cirebon - Semarang Tawang (235 km)
+    R3. Cirebon - Purwokerto (135 km)
+    R4. Cirebon - Yogyakarta (330 km)
+    R5. Cirebon - Surabaya Pasarturi (510 km)
+  Pilih kode rute      :   Tanggal (YYYY-MM-DD) :   Kelas (Ekonomi/Bisnis/Eksekutif):   Tiket TK-0004 dipesan, harga Rp58.750.
+
+=== SISTEM TIKET KERETA API ===
+1. Pesan tiket
+2. Lihat semua tiket
+3. Cari tiket
+4. Ubah tiket
+5. Batalkan tiket
+0. Keluar
+Pilih menu:   Nama penumpang       :   Rute tersedia:
+    R1. Cirebon - Jakarta Gambir (220 km)
+    R2. Cirebon - Semarang Tawang (235 km)
+    R3. Cirebon - Purwokerto (135 km)
+    R4. Cirebon - Yogyakarta (330 km)
+    R5. Cirebon - Surabaya Pasarturi (510 km)
+  Pilih kode rute      :   Tanggal (YYYY-MM-DD) :   Kelas (Ekonomi/Bisnis/Eksekutif):   Tiket TK-0005 dipesan, harga Rp336.000.
+
+=== SISTEM TIKET KERETA API ===
+1. Pesan tiket
+2. Lihat semua tiket
+3. Cari tiket
+4. Ubah tiket
+5. Batalkan tiket
+0. Keluar
+Pilih menu:   Nama penumpang       :   Rute tersedia:
+    R1. Cirebon - Jakarta Gambir (220 km)
+    R2. Cirebon - Semarang Tawang (235 km)
+    R3. Cirebon - Purwokerto (135 km)
+    R4. Cirebon - Yogyakarta (330 km)
+    R5. Cirebon - Surabaya Pasarturi (510 km)
+  Pilih kode rute      :   Kode rute tidak dikenal.
+
+=== SISTEM TIKET KERETA API ===
+1. Pesan tiket
+2. Lihat semua tiket
+3. Cari tiket
+4. Ubah tiket
+5. Batalkan tiket
+0. Keluar
+Pilih menu:   Nama penumpang       :   Rute tersedia:
+    R1. Cirebon - Jakarta Gambir (220 km)
+    R2. Cirebon - Semarang Tawang (235 km)
+    R3. Cirebon - Purwokerto (135 km)
+    R4. Cirebon - Yogyakarta (330 km)
+    R5. Cirebon - Surabaya Pasarturi (510 km)
+  Pilih kode rute      :   Tanggal (YYYY-MM-DD) :   Kelas (Ekonomi/Bisnis/Eksekutif):   Gagal memesan: Tanggal harus berformat YYYY-MM-DD
+
+=== SISTEM TIKET KERETA API ===
+1. Pesan tiket
+2. Lihat semua tiket
+3. Cari tiket
+4. Ubah tiket
+5. Batalkan tiket
+0. Keluar
+Pilih menu:   ID       Penumpang        Rute                       Tanggal    Kelas          Harga
+  TK-0001  Siti Aminah      Cirebon - Jakarta Gambir   2026-12-20 Eksekutif  Rp162.000
+  TK-0002  Budi Santoso     Cirebon - Purwokerto       2026-12-21 Ekonomi     Rp35.000
+  TK-0003  Citra Dewi       Cirebon - Yogyakarta       2026-12-22 Bisnis     Rp147.000
+  TK-0004  Agus Salim       Cirebon - Semarang Tawang  2026-12-23 Ekonomi     Rp58.750
+  TK-0005  Dewi Lestari     Cirebon - Surabaya Pasartu 2026-12-24 Eksekutif  Rp336.000
+  Total pendapatan: Rp738.750
+
+=== SISTEM TIKET KERETA API ===
+1. Pesan tiket
+2. Lihat semua tiket
+3. Cari tiket
+4. Ubah tiket
+5. Batalkan tiket
+0. Keluar
+Pilih menu: Data tersimpan. Sampai jumpa!
