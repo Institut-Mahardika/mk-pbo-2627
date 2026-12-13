@@ -2,3 +2,14 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# Keluaran hasil menjalankan contoh pertemuan 9 (bukan kode sumber)
+pertemuan9/daftar_judul.txt
+pertemuan9/katalog.txt
+pertemuan9/katalog.json
+pertemuan9/katalog_buku.json
+pertemuan9/koleksi.json
+pertemuan9/data/
+pertemuan9/*.rusak
+pertemuan9/katalog_latihan/data/
+pertemuan9/katalog_latihan/laporan/
