@@ -1,0 +1,23 @@
+Kode barang: Jumlah     :   Kopi Susu x2 masuk keranjang.
+Kode barang: Jumlah     :   Roti Bakar x1 masuk keranjang.
+Nama          Jml  Harga
+----------  -----  --------
+Kopi Susu       2  Rp16.000
+Roti Bakar      1  Rp12.000
+  Subtotal: Rp28.000
+  1. Tunai         total Rp28.000
+  2. Transfer Bank total Rp30.500
+  3. E-Wallet      total Rp28.420
+  4. QRIS          total Rp28.196
+  5. Kartu Debit   total Rp29.000
+Pilih metode:          KOPERASI MAHASISWA         
+TRX-001  13-12-2026 16:01
+------------------------------------
+Kopi Susu        x2        Rp16.000
+Roti Bakar       x1        Rp12.000
+------------------------------------
+Subtotal                    Rp28.000
+Admin Kartu Debit            Rp1.000
+TOTAL                       Rp29.000
+  Masukkan kartu ke mesin EDC dan ketik PIN.
+Terima kasih. Sampai jumpa!
