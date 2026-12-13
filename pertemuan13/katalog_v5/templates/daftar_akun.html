@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block judul %}Daftar Akun{% endblock %}
+{% block isi %}
+<h1>Daftar Akun</h1>
+<form method="post" action="{{ url_for('auth.daftar') }}">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <label>Nama pengguna (huruf kecil, angka, garis bawah)
+    <input type="text" name="username" value="{{ nilai.username }}"
+           autocomplete="username" required>
+  </label>
+  <label>Nama lengkap
+    <input type="text" name="nama" value="{{ nilai.nama }}" required>
+  </label>
+  <label>Kata sandi (minimal 10 karakter)
+    <input type="password" name="sandi" autocomplete="new-password"
+           required>
+  </label>
+  <label>Ulangi kata sandi
+    <input type="password" name="ulang" autocomplete="new-password"
+           required>
+  </label>
+  <button type="submit">Daftar</button>
+</form>
+<p>Sudah punya akun? <a href="{{ url_for('auth.masuk') }}">Masuk</a></p>
+{% endblock %}

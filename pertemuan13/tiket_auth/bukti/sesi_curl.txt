@@ -1,0 +1,36 @@
+$ curl /  (tamu)
+HTTP/1.1 302 FOUND
+Location: /masuk?next=/
+
+$ login siti dengan sandi salah
+HTTP/1.1 401 UNAUTHORIZED
+<div class="notif galat" role="alert">Nama pengguna atau kata sandi salah</div>
+
+$ POST /masuk tanpa token CSRF
+403
+
+$ daftar akun siti (peran=admin diselipkan di form)
+HTTP/1.1 302 FOUND
+Location: /masuk
+
+$ login siti
+HTTP/1.1 302 FOUND
+Location: /
+
+$ siti memesan tiket (pemilik=admin diselipkan di form)
+HTTP/1.1 302 FOUND
+Location: /tiket/TK-0001
+
+$ siti membuka /audit
+403
+
+$ siti membuka /tiket/TK-9999 dan /tiket/TK-0001/ubah
+404 403
+
+$ siti keluar (GET lalu POST)
+405 302
+
+$ admin membuka / dan /audit
+ TK-0001 
+ Total pendapatan: Rp162.000 
+Jejak audit utuh.

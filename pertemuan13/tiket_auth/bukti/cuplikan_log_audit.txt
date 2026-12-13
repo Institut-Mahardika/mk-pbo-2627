@@ -1,0 +1,18 @@
+# Cuplikan data/app.log (tanpa kata sandi dan tanpa nama penumpang)
+2026-12-13 16:27:06,134 | INFO     | repo.tiket_repository | data.json belum ada, mulai dari data kosong
+2026-12-13 16:27:06,134 | INFO     | repo.pengguna_repository | 1 akun dimuat
+2026-12-13 16:27:09,151 | WARNING  | layanan.auth | Login 'siti' gagal (sandi salah atau akun tidak ada)
+2026-12-13 16:27:09,253 | INFO     | repo.pengguna_repository | Akun 'siti' dibuat, peran pelanggan
+2026-12-13 16:27:09,343 | INFO     | layanan.auth | Login 'siti' berhasil
+2026-12-13 16:27:09,368 | INFO     | repo.tiket_repository | Tiket TK-0001 dipesan, kelas Eksekutif
+2026-12-13 16:27:09,421 | INFO     | layanan.auth | Logout 'siti'
+2026-12-13 16:27:09,534 | INFO     | layanan.auth | Login 'admin' berhasil
+
+# Ringkasan data/audit.jsonl (aktor diambil dari pengguna yang login)
+1 DAFTAR admin BERHASIL admin
+2 MASUK siti GAGAL siti
+3 DAFTAR siti BERHASIL siti
+4 MASUK siti BERHASIL siti
+5 TAMBAH TK-0001 BERHASIL siti
+6 KELUAR siti BERHASIL siti
+7 MASUK admin BERHASIL admin

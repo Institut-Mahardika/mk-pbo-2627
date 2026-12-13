@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block judul %}Tiket{% endblock %} - Sistem Tiket</title>
+  <link rel="stylesheet"
+        href="{{ url_for('static', filename='gaya.css') }}">
+</head>
+<body>
+<nav>
+  {% if g.pengguna %}
+  <a href="{{ url_for('tiket.daftar') }}">Daftar Tiket</a>
+  <a href="{{ url_for('tiket.pesan') }}">Pesan Tiket</a>
+  {% if g.pengguna.boleh("audit.lihat") %}
+  <a href="{{ url_for('tiket.periksa_audit') }}">Audit</a>
+  {% endif %}
+  <a href="{{ url_for('auth.profil') }}">{{ g.pengguna.nama }}</a>
+  <span class="pengguna">({{ g.pengguna.peran.nama }})</span>
+  <form method="post" action="{{ url_for('auth.keluar') }}"
+        class="inline">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <button type="submit">Keluar</button>
+  </form>
+  {% else %}
+  <a href="{{ url_for('auth.masuk') }}">Masuk</a>
+  <a href="{{ url_for('auth.daftar') }}">Daftar Akun</a>
+  {% endif %}
+</nav>
+{% for kategori, isi in get_flashed_messages(with_categories=true) %}
+<div class="notif {{ kategori }}" role="alert">{{ isi }}</div>
+{% endfor %}
+<main>
+{% block isi %}{% endblock %}
+</main>
+<footer>Pemrograman Berorientasi Objek (IF14-WA) | UIM</footer>
+</body>
+</html>

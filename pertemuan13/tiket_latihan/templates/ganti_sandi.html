@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block judul %}Ganti Kata Sandi{% endblock %}
+{% block isi %}
+<h1>Ganti Kata Sandi</h1>
+<form method="post" action="{{ url_for('auth.ganti_sandi') }}">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <label>Kata sandi lama
+    <input type="password" name="sandi_lama" autocomplete="current-password" required>
+  </label>
+  <label>Kata sandi baru (minimal 10 karakter)
+    <input type="password" name="sandi_baru" autocomplete="new-password" required>
+  </label>
+  <label>Ulangi kata sandi baru
+    <input type="password" name="ulang" autocomplete="new-password" required>
+  </label>
+  <button type="submit">Ganti</button>
+</form>
+{% endblock %}

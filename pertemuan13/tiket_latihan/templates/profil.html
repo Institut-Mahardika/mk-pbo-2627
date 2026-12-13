@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block judul %}Profil{% endblock %}
+{% block isi %}
+<h1>Profil Saya</h1>
+<table>
+  <tr><th>Nama</th><td>{{ g.pengguna.nama }}</td></tr>
+  <tr><th>Nama pengguna</th><td>{{ g.pengguna.username }}</td></tr>
+  <tr><th>Peran</th><td>{{ g.pengguna.peran.nama }}</td></tr>
+  <tr><th>Izin</th><td>{% for i in izin %}{{ i }}{% if not loop.last %}, {% endif %}{% else %}(tidak ada){% endfor %}</td></tr>
+</table>
+<p>Halaman ini membantu menelusuri 403: bandingkan izin di sini dengan
+izin yang diminta halaman tujuan.</p>
+<p><a href="{{ url_for('auth.ganti_sandi') }}">Ganti kata sandi</a></p>
+{% endblock %}
