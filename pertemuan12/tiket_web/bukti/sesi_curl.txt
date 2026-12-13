@@ -1,0 +1,29 @@
+$ curl -i -d "nama=Siti Aminah&rute=R1&tanggal=2026-12-20&kelas=Eksekutif" /tiket/baru
+HTTP/1.1 302 FOUND
+Server: Werkzeug/3.1.9 Python/3.13.18
+Date: Sun, 13 Dec 2026 16:19:16 GMT
+Content-Type: text/html; charset=utf-8
+
+$ curl -i -d "nama=Budi&rute=R3&tanggal=besok&kelas=Ekonomi" /tiket/baru  (tanggal salah)
+HTTP/1.1 400 BAD REQUEST
+<div class="notif galat" role="alert">Tanggal harus berformat YYYY-MM-DD</div>
+
+$ curl -i -d "tanggal=&kelas=Bisnis" /tiket/TK-0002/ubah
+HTTP/1.1 302 FOUND
+Server: Werkzeug/3.1.9 Python/3.13.18
+Date: Sun, 13 Dec 2026 16:19:16 GMT
+
+$ curl -i /tiket/TK-0001/batalkan  (GET)
+HTTP/1.1 405 METHOD NOT ALLOWED
+Server: Werkzeug/3.1.9 Python/3.13.18
+
+$ curl -i -X POST /tiket/TK-0001/batalkan
+HTTP/1.1 302 FOUND
+Server: Werkzeug/3.1.9 Python/3.13.18
+Date: Sun, 13 Dec 2026 16:19:16 GMT
+
+$ curl -i -X POST /tiket/TK-9999/batalkan
+HTTP/1.1 404 NOT FOUND
+
+$ curl /audit | grep audit
+<p class="ok">Jejak audit utuh.</p>

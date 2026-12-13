@@ -13,3 +13,6 @@ pertemuan9/data/
 pertemuan9/*.rusak
 pertemuan9/katalog_latihan/data/
 pertemuan9/katalog_latihan/laporan/
+
+# Keluaran menjalankan aplikasi Flask pertemuan 12 (data pribadi uji)
+pertemuan12/**/data/

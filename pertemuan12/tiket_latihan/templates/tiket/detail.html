@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block judul %}Tiket {{ tiket.id_tiket }}{% endblock %}
+{% block isi %}
+<h1>Tiket {{ tiket.id_tiket }}</h1>
+<table>
+  <tr><th>Penumpang</th><td>{{ tiket.nama_penumpang }}</td></tr>
+  <tr><th>Rute</th><td>{{ tiket.rute }} ({{ tiket.jarak_km }} km)</td></tr>
+  <tr><th>Tanggal</th><td>{{ tiket.tanggal|tanggal_indonesia }}</td></tr>
+  <tr><th>Kelas</th><td>{{ tiket.kelas }}</td></tr>
+  <tr><th>Harga</th><td>{{ tiket.harga|rupiah }}</td></tr>
+</table>
+<p>
+  <a href="{{ url_for('tiket.ubah', id_tiket=tiket.id_tiket) }}">Ubah tiket</a>
+</p>
+<p>
+  <a href="{{ url_for('tiket.konfirmasi_batal', id_tiket=tiket.id_tiket) }}">Batalkan tiket...</a>
+</p>
+<h2>Riwayat audit</h2>
+{% if riwayat %}
+<ul>
+  {% for c in riwayat %}
+  <li>#{{ c.no }} {{ c.waktu }} {{ c.aktor }} {{ c.aksi }} {{ c.status }}</li>
+  {% endfor %}
+</ul>
+{% else %}
+<p>Belum ada catatan audit.</p>
+{% endif %}
+{% endblock %}

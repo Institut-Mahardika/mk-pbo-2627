@@ -1,0 +1,20 @@
+# Cuplikan data/app.log (hanya ID, tanpa nama penumpang)
+2026-12-13 16:19:13,342 | INFO     | repo.tiket_repository | data.json belum ada, mulai dari data kosong
+2026-12-13 16:19:16,235 | INFO     | repo.tiket_repository | Tiket TK-0001 dipesan, kelas Eksekutif
+2026-12-13 16:19:16,263 | INFO     | repo.tiket_repository | Tiket TK-0002 dipesan, kelas Ekonomi
+2026-12-13 16:19:16,271 | INFO     | repo.tiket_repository | Tiket TK-0003 dipesan, kelas Bisnis
+2026-12-13 16:19:16,281 | INFO     | repo.tiket_repository | Tiket TK-0004 dipesan, kelas Ekonomi
+2026-12-13 16:19:16,289 | INFO     | repo.tiket_repository | Tiket TK-0005 dipesan, kelas Eksekutif
+2026-12-13 16:19:16,299 | INFO     | repo.tiket_repository | Tiket TK-0002 diubah
+2026-12-13 16:19:16,314 | INFO     | repo.tiket_repository | Tiket TK-0001 dibatalkan
+2026-12-13 16:19:16,323 | WARNING  | repo.tiket_repository | HAPUS 'TK-9999' gagal: TiketTidakDitemukanError('TK-9999')
+
+# Ringkasan data/audit.jsonl
+1 TAMBAH TK-0001 BERHASIL web
+2 TAMBAH TK-0002 BERHASIL web
+3 TAMBAH TK-0003 BERHASIL web
+4 TAMBAH TK-0004 BERHASIL web
+5 TAMBAH TK-0005 BERHASIL web
+6 UBAH TK-0002 BERHASIL web
+7 HAPUS TK-0001 BERHASIL web
+8 HAPUS TK-9999 GAGAL web

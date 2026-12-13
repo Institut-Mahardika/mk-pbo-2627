@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block judul %}Tiket{% endblock %} - Sistem Tiket</title>
+  <link rel="stylesheet"
+        href="{{ url_for('static', filename='gaya.css') }}">
+</head>
+<body>
+<nav>
+  <a href="{{ url_for('tiket.daftar') }}">Daftar Tiket</a>
+  <a href="{{ url_for('tiket.pesan') }}">Pesan Tiket</a>
+  <a href="{{ url_for('tiket.periksa_audit') }}">Audit</a>
+</nav>
+{% for kategori, isi in get_flashed_messages(with_categories=true) %}
+<div class="notif {{ kategori }}" role="alert">{{ isi }}</div>
+{% endfor %}
+<main>
+{% block isi %}{% endblock %}
+</main>
+<footer>Pemrograman Berorientasi Objek (IF14-WA) | UIM</footer>
+</body>
+</html>

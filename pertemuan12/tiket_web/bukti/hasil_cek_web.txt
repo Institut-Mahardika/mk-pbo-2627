@@ -1,0 +1,27 @@
+LULUS  uji_01_struktur_proyek
+LULUS  uji_02_pemisahan_lapisan
+LULUS  uji_03_factory_menyuntik_repo
+LULUS  uji_04_dua_aplikasi_terpisah
+LULUS  uji_05_repo_bawaan_membuat_berkas
+LULUS  uji_06_filter_rupiah
+LULUS  uji_07_halaman_404
+LULUS  uji_08_halaman_500
+LULUS  uji_09_daftar_konteks
+LULUS  uji_10_daftar_cari
+LULUS  uji_11_pesan_get
+LULUS  uji_12_pesan_post_sah
+LULUS  uji_13_pesan_post_tidak_sah
+LULUS  uji_14_pesan_rute_tidak_dikenal
+LULUS  uji_15_detail_ada
+LULUS  uji_16_detail_tidak_ada
+LULUS  uji_17_ubah_get
+LULUS  uji_18_ubah_post_sah
+LULUS  uji_19_ubah_post_tidak_sah
+LULUS  uji_20_batalkan
+LULUS  uji_21_batalkan_tidak_ada_dan_get
+LULUS  uji_22_halaman_audit
+LULUS  uji_23_navigasi_dan_flash
+LULUS  uji_24_daftar_html
+LULUS  uji_25_form_html
+LULUS  uji_26_autoescape
+Skor pemeriksa: 26/26

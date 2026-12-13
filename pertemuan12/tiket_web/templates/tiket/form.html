@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block judul %}{{ judul }}{% endblock %}
+{% block isi %}
+<h1>{{ judul }}</h1>
+<form method="post" action="{{ aksi }}">
+  {% if mode == "baru" %}
+  <label>Nama penumpang
+    <input type="text" name="nama" value="{{ nilai.nama }}">
+  </label>
+  <label>Rute
+    <select name="rute">
+      {% for kode, (nama_rute, jarak) in rute.items() %}
+      <option value="{{ kode }}"{% if nilai.rute == kode %} selected{% endif %}>{{ nama_rute }} ({{ jarak }} km)</option>
+      {% endfor %}
+    </select>
+  </label>
+  {% else %}
+  <p><strong>Penumpang:</strong> {{ nilai.nama }}</p>
+  <p><strong>Rute:</strong> {{ nilai.rute }}</p>
+  {% endif %}
+  <label>Tanggal (YYYY-MM-DD)
+    <input type="text" name="tanggal" value="{{ nilai.tanggal }}">
+  </label>
+  <label>Kelas
+    <select name="kelas">
+      {% for k in kelas %}
+      <option value="{{ k }}"{% if nilai.kelas == k %} selected{% endif %}>{{ k }}</option>
+      {% endfor %}
+    </select>
+  </label>
+  <button type="submit">Simpan</button>
+</form>
+{% endblock %}

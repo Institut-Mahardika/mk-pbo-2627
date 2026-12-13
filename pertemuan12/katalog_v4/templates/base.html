@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block judul %}Katalog{% endblock %} - Katalog Buku</title>
+  <link rel="stylesheet"
+        href="{{ url_for('static', filename='gaya.css') }}">
+</head>
+<body>
+<nav>
+  <a href="{{ url_for('buku.daftar') }}">Katalog</a>
+  <a href="{{ url_for('buku.tambah') }}">Tambah Buku</a>
+</nav>
+{% for kategori, isi in get_flashed_messages(with_categories=true) %}
+<div class="notif {{ kategori }}" role="alert">{{ isi }}</div>
+{% endfor %}
+<main>
+{% block isi %}{% endblock %}
+</main>
+<footer>Katalog Buku v4 | Pemrograman Berorientasi Objek</footer>
+</body>
+</html>

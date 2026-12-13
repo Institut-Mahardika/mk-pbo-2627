@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block judul %}Tambah Buku{% endblock %}
+{% block isi %}
+<h1>Tambah Buku</h1>
+<form method="post" action="{{ url_for('buku.tambah') }}">
+  <label>Kode
+    <input type="text" name="kode" value="{{ nilai.kode }}">
+  </label>
+  <label>Judul
+    <input type="text" name="judul" value="{{ nilai.judul }}">
+  </label>
+  <label>Penulis
+    <input type="text" name="penulis" value="{{ nilai.penulis }}">
+  </label>
+  <label>Tahun terbit
+    <input type="text" name="tahun" value="{{ nilai.tahun }}">
+  </label>
+  <label>Stok
+    <input type="text" name="stok" value="{{ nilai.stok or 1 }}">
+  </label>
+  <button type="submit">Simpan</button>
+</form>
+{% endblock %}

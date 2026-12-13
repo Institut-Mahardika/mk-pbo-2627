@@ -1,0 +1,36 @@
+/* gaya.css - tampilan sederhana untuk aplikasi Flask praktikum. */
+* { box-sizing: border-box; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  margin: 0; background: #f5f6f8; color: #1f2933; line-height: 1.5;
+}
+nav {
+  background: #1d3557; padding: .75rem 1.5rem;
+  display: flex; gap: 1.25rem; flex-wrap: wrap;
+}
+nav a { color: #fff; text-decoration: none; font-weight: 600; }
+nav a:hover { text-decoration: underline; }
+main { max-width: 60rem; margin: 1.5rem auto; padding: 0 1rem; }
+footer { text-align: center; color: #667; font-size: .85rem; padding: 2rem 1rem; }
+h1 { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; background: #fff; }
+th, td { border: 1px solid #d5d9df; padding: .5rem .6rem; text-align: left; }
+th { background: #e8ecf1; }
+form { margin: .5rem 0 1rem; }
+label { display: block; margin: .6rem 0; font-weight: 600; }
+input, select {
+  display: block; padding: .45rem .5rem; margin-top: .2rem;
+  border: 1px solid #aab; border-radius: 4px; min-width: 14rem;
+}
+td form { display: flex; gap: .4rem; align-items: center; margin: 0; }
+td input { margin: 0; }
+button {
+  background: #1d3557; color: #fff; border: 0; border-radius: 4px;
+  padding: .45rem .9rem; cursor: pointer;
+}
+button.bahaya { background: #b3261e; }
+.notif { max-width: 60rem; margin: 1rem auto 0; padding: .7rem 1rem; border-radius: 4px; }
+.notif.sukses { background: #dff3e4; border: 1px solid #7bc58d; }
+.notif.galat { background: #fde4e1; border: 1px solid #e0877d; }
+.ok { color: #1b6e32; font-weight: 700; }
+.bahaya-teks { color: #b3261e; font-weight: 700; }

@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block judul %}Konfirmasi pembatalan{% endblock %}
+{% block isi %}
+<h1>Batalkan tiket {{ tiket.id_tiket }}?</h1>
+<p>Tiket atas nama <strong>{{ tiket.nama_penumpang }}</strong>
+   ({{ tiket.rute }}, {{ tiket.tanggal|tanggal_indonesia }}) akan dibatalkan.</p>
+<form method="post"
+      action="{{ url_for('tiket.batalkan', id_tiket=tiket.id_tiket) }}">
+  <button type="submit" class="bahaya">Ya, batalkan</button>
+  <a href="{{ url_for('tiket.detail', id_tiket=tiket.id_tiket) }}">Tidak, kembali</a>
+</form>
+{% endblock %}

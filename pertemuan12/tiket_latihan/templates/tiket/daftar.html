@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block judul %}Daftar Tiket{% endblock %}
+{% block isi %}
+<h1>Daftar Tiket</h1>
+<form method="get" action="{{ url_for('tiket.daftar') }}">
+  <input type="search" name="q" value="{{ q }}"
+         placeholder="Nama penumpang">
+  <select name="kelas">
+    <option value="">Semua kelas</option>
+    {% for k in kelas %}
+    <option value="{{ k }}"{% if kelas_dipilih == k %} selected{% endif %}>{{ k }}</option>
+    {% endfor %}
+  </select>
+  <button type="submit">Cari</button>
+</form>
+{% if daftar %}
+<table>
+  <thead>
+    <tr><th>ID</th><th>Penumpang</th><th>Rute</th><th>Tanggal</th>
+        <th>Kelas</th><th>Harga</th></tr>
+  </thead>
+  <tbody>
+  {% for t in daftar %}
+    <tr>
+      <td><a href="{{ url_for('tiket.detail', id_tiket=t.id_tiket) }}">{{ t.id_tiket }}</a></td>
+      <td>{{ t.nama_penumpang }}</td>
+      <td>{{ t.rute }}</td>
+      <td>{{ t.tanggal|tanggal_indonesia }}</td>
+      <td>{{ t.kelas }}</td>
+      <td>{{ t.harga|rupiah }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<p>Belum ada tiket.</p>
+{% endif %}
+{% if jumlah_hal > 1 %}
+<p>
+  {% if hal > 1 %}<a href="{{ url_for('tiket.daftar', q=q, kelas=kelas_dipilih, hal=hal - 1) }}">&laquo; Sebelumnya</a>{% endif %}
+  Halaman {{ hal }} dari {{ jumlah_hal }}
+  {% if hal < jumlah_hal %}<a href="{{ url_for('tiket.daftar', q=q, kelas=kelas_dipilih, hal=hal + 1) }}">Berikutnya &raquo;</a>{% endif %}
+</p>
+{% endif %}
+<p>Total pendapatan: {{ total|rupiah }}</p>
+{% endblock %}

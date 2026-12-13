@@ -1,0 +1,5 @@
+LULUS  uji_01_halaman_awal_kosong
+LULUS  uji_02_url_tidak_dikenal
+LULUS  uji_03_pesan_lalu_lihat
+LULUS  uji_04_batalkan
+Hasil uji_web: 4/4 lulus
