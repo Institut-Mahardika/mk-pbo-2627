@@ -1,0 +1,4 @@
+===== STRUK KOPERASI =====
+Kopi Susu    2 x   8000
+Roti Bakar   1 x  12000
+TOTAL               28000
