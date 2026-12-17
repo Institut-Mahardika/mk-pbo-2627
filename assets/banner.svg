@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Praktik Pemrograman Berorientasi Objek, kelas IF14-WA">
+  <rect width="1200" height="300" rx="16" fill="#0f172a"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="64" y="84" font-size="20" fill="#94a3b8">class PraktikPBO(MataKuliah):</text>
+    <text x="64" y="156" font-size="52" font-weight="700" fill="#f8fafc">Pemrograman</text>
+    <text x="64" y="214" font-size="52" font-weight="700" fill="#f8fafc">Berorientasi Objek</text>
+    <text x="64" y="260" font-size="20" fill="#fbbf24">IF14-WA | Institut Mahardika | Python</text>
+  </g>
+  <g fill="#1e293b" stroke="#475569" stroke-width="2">
+    <rect x="850" y="46" width="240" height="70" rx="8"/>
+    <rect x="720" y="184" width="200" height="70" rx="8"/>
+    <rect x="950" y="184" width="200" height="70" rx="8"/>
+  </g>
+  <path d="M970 132 V156 M820 184 V156 H1050 V184" fill="none" stroke="#475569" stroke-width="2"/>
+  <path d="M970 117 L960 134 H980 Z" fill="#0f172a" stroke="#fbbf24" stroke-width="2"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#e2e8f0" text-anchor="middle">
+    <text x="970" y="88">Koleksi (ABC)</text>
+    <text x="820" y="226">Buku</text>
+    <text x="1050" y="226">Majalah</text>
+  </g>
+</svg>
